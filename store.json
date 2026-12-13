@@ -1,0 +1,7 @@
+{
+  "name": "Turno",
+  "tagline": "График, выручка и зарплата для кальянной. Синхронизация Mac ↔ iPhone",
+  "description": "Учёт графика, выручки и зарплаты для кальянной. Синхронизация Mac ↔ iPhone, разрешение конфликтов и откат изменений.",
+  "category": "productivity",
+  "icon": "Sources/Turno/Assets.xcassets/AppIcon.appiconset/AppIcon1024.png"
+}
